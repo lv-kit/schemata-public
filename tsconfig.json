@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM"],
+    "strict": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+    "types": ["node", "vscode", "svelte"]
+  },
+  "include": ["src/**/*.ts", "webview/src/**/*.ts", "webview/src/**/*.svelte", "webview/*.ts", "webview/src/**/*.d.ts"]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "schemata",
+  "displayName": "Schemata",
+  "description": "DBML ファイルを ER 図でプレビューし、テーブル間の関係をプレビュー上で編集できます。",
+  "version": "0.1.0",
+  "publisher": "lv-kit",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lv-kit/schemata-public.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Visualization",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "dbml",
+    "er diagram",
+    "database",
+    "schema"
+  ],
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onLanguage:dbml"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "dbml",
+        "aliases": [
+          "DBML"
+        ],
+        "extensions": [
+          ".dbml"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "schemata.openPreview",
+        "title": "Schemata: プレビューを横に開く",
+        "icon": "$(open-preview)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "schemata.openPreview",
+          "when": "resourceLangId == dbml",
+          "group": "navigation"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "schemata.openPreview",
+          "when": "resourceLangId == dbml"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "schemata.openPreview",
+        "key": "ctrl+k v",
+        "mac": "cmd+k v",
+        "when": "resourceLangId == dbml"
+      }
+    ]
+  },
+  "scripts": {
+    "build:extension": "esbuild src/extension.ts --bundle --platform=node --format=cjs --external:vscode --outfile=dist/extension.js --sourcemap --minify",
+    "build:webview": "vite build --config webview/vite.config.ts",
+    "build": "pnpm run build:webview && pnpm run build:extension",
+    "check": "svelte-check --tsconfig ./tsconfig.json && tsc --noEmit -p tsconfig.json",
+    "test": "vitest --run",
+    "package": "pnpm run build && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@dbml/core": "^8.3.1",
+    "@lucide/svelte": "^1.25.0",
+    "@sveltejs/vite-plugin-svelte": "^7.2.0",
+    "@tailwindcss/forms": "^0.5.11",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^3.0.0",
+    "esbuild": "^0.25.0",
+    "svelte": "^5.56.7",
+    "svelte-check": "^4.7.3",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.1.5",
+    "vitest": "^4.1.10"
+  }
+}
