@@ -7,8 +7,9 @@
     "strict": true,
     "skipLibCheck": true,
     "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
     "noEmit": true,
     "types": ["node", "vscode", "svelte"]
   },
-  "include": ["src/**/*.ts", "webview/src/**/*.ts", "webview/src/**/*.svelte", "webview/*.ts", "webview/src/**/*.d.ts"]
+  "include": ["src/**/*.ts", "webview/src/**/*.ts", "webview/src/**/*.svelte", "webview/*.mts", "webview/plugins/*.mts", "webview/src/**/*.d.ts"]
 }
