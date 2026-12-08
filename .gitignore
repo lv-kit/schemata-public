@@ -2,4 +2,9 @@ node_modules/
 dist/
 media/
 *.vsix
-.claude/
+.claude/*
+!.claude/rules/
+!.claude/skills/
+!.claude/agents/
+!.claude/hooks/
+!.claude/settings.json
