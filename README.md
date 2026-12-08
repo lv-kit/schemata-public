@@ -2,11 +2,11 @@
 
 DBML Studio は、DBML を編集して ER 図をプレビューできるデスクトップアプリです。
 
-このリポジトリは配布専用です。ソースコードは含まず、ビルド済みの成果物を [Releases](https://github.com/lv-kit/schemata-public/releases) で配布します。
+このリポジトリは、DBML Studio の配布先です。DBML Studio のソースコードは含まず、ビルド済みの成果物を [Releases](https://github.com/stargazy-xyz/schemata-public/releases) で配布します。あわせて、VS Code 拡張機能 [Schemata](#vs-code-拡張機能-schemata) のソースコードを置いています。
 
 ## ダウンロード
 
-[最新のリリース](https://github.com/lv-kit/schemata-public/releases/latest)から、お使いの OS 向けのファイルを取得してください。
+[最新のリリース](https://github.com/stargazy-xyz/schemata-public/releases/latest)から、お使いの OS 向けのファイルを取得してください。
 
 | OS | ファイル |
 |---|---|
