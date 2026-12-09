@@ -35,7 +35,7 @@ trigger: always_on
 
 作業ブランチへの push と、PR の作成・更新は承認なしで行う。手順は `development-delivery`（`development-workflow` の手順4以降）に従う。
 
-PR の merge は、Issue に紐づくかどうかにかかわらず、次の除外条件に当たらない限り、追加承認なしで行う。ユーザーが「merge しない」「確認してから merge」と指示したときは merge しない。除外条件に当たるときは merge せず状況を報告する。手順は `development-delivery` の merge の手順に従う。
+PR の merge は、ユーザーの明示承認を得てから行う。プロジェクトの `AGENTS.md` に別の merge 方針があればそれに従う。Issue 対応の依頼や「完了まで進めて」といった指示は merge の承認とみなさない。承認が曖昧なとき、または「merge しない」「確認してから merge」と指示されたときは merge しない。承認があっても、次のいずれかに当たるときは merge せず状況を報告する。手順は `development-delivery` の merge の手順に従う。
 
 - 課金・利用枠以外の理由による必須CIの失敗
 - 未対応のPRコメントやブロッキング指摘の残存
