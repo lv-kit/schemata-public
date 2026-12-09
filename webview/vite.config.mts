@@ -15,7 +15,7 @@ export default defineConfig({
 		emptyOutDir: true,
 		cssCodeSplit: false,
 		sourcemap: false,
-		rollupOptions: {
+		rolldownOptions: {
 			input: fileURLToPath(new URL('./src/main.ts', import.meta.url)),
 			output: {
 				entryFileNames: 'webview.js',

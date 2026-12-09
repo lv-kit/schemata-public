@@ -33,4 +33,4 @@ pnpm run build     # media/ と dist/ を生成
 pnpm run package   # .vsix を生成
 ```
 
-`webview/src/lib/` の ER 図コンポーネントは DBML Studio から取り込んだものです。`@dbml/core` に含まれる SQL インポート用の ANTLR パーサー（約 20MB）は `webview/plugins/slim-dbml-core.mts` でビルド時に取り除いており、Webview は約 1.5MB になります。
+`webview/src/lib/` の ER 図コンポーネントは DBML Studio から取り込んだものです。`@dbml/core` に含まれる SQL インポート用の ANTLR パーサー（約 20MB）は `webview/plugins/slim-dbml-core.mts` でビルド時に取り除いており、Webview は約 1.1MB になります。
