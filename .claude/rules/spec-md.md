@@ -1,1 +1,0 @@
-../../.agents/rules/spec-md.md
